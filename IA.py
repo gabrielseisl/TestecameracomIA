@@ -8,7 +8,7 @@ print("Carregando inteligencia artificial...")
 modelo = YOLO("yolo11n.pt")
 
 
-url = "http://192.168.101.17:8080/video"
+url = ""
 camera = cv2.VideoCapture(url)
 
 if not camera.isOpened():
